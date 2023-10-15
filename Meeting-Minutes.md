@@ -11,7 +11,8 @@
 ## Completed
 - Product Backlog
     * Completed added user stories to GitHub issues
-    * Started Working on UI Mockups (Login and Home Page)
+- Started Working on UI Mockups
+    * Login and Home Page UI finished
 
 ## To Work On
 1. User Interface Mockups and Storyboard Sequences
