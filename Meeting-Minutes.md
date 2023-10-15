@@ -1,6 +1,6 @@
 # Meeting Minutes (Saturday, Oct 14, 2023)
 
-## Attendance
+\## Attendance
  - [x] Tawfeeq Mannan
  - [x] Kevin Qian
  - [x] Parshva Shah
@@ -8,10 +8,10 @@
  - [x] Samin Zaman
  - [x] Nnamdi Ajoku
 
-## Completed
+\## Completed
  - Product Backlog
 
-## To Work On
+\## To Work On
 1. User Interface Mockups and Storyboard Sequences
     * Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, diagram storyboard sequences of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Within the diagrams, reference the relevant requirements. Convincingly show all the requirements are covered.
 2. Object-Oriented Analysis
