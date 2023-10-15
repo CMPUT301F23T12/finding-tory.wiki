@@ -16,7 +16,7 @@
 
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T12/projects/1)
 * User Interface Mockups and Storyboard Sequences
-* Object-Oriented Analysis
+* [Object-Oriented Analysis](https://github.com/CMPUT301F23T12/finding-tory/wiki/CRC-Cards)
 
 
 ## Project Part 3 Deliverables 
