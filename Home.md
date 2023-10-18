@@ -15,7 +15,7 @@
 ## Project Part 2 Deliverables
 
 * [Product Backlog](https://github.com/orgs/CMPUT301F23T12/projects/1)
-* User Interface Mockups and Storyboard Sequences
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F23T12/finding-tory/wiki/Part-2:-UI-and-Storyboard)
 * [Object-Oriented Analysis](https://github.com/CMPUT301F23T12/finding-tory/wiki/Part-2:-CRC-Cards)
 
 
