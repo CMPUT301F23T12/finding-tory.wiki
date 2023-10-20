@@ -4,7 +4,7 @@
 ### UserProfile
 |Responsibilities|Collaborators|
 |:-|:-|
-|Store actual user data such as username, password, display name etc||
+|Store actual user data such as username, password, display name etc|ProfileViewActivity|
 
 ### UserList
 |Responsibilities|Collaborators|
@@ -23,7 +23,7 @@
 |:-|:-|
 |Allow the users to input their details for account creation|LoginActivity, LedgerActivity|
 |Validate input details (e.g password strength, unique username)|UserProfileData|
-|Save new user details to the database|
+|Save new user details to the database||
 
 ### ProfileViewActivity
 |Responsibilities|Collaborators|
