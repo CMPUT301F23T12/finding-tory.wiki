@@ -138,14 +138,8 @@
 ### MediaFragment
 |Responsibilities|Collaborators|
 |:-|:-|
-|Allows user selection for getting an image from gallery or camera|AndroidGallery|
-||AndroidCamera|
-
-### MediaFragment
-|Responsibilities|Collaborators|
-|:-|:-|
-|Allows user selection for getting an image from a gallery or camera. Open external android app.|AndroidGallery|
-||AndroidCamera|
+|Allows user selection for getting an image from a gallery or camera. Open external android app.|InventoryAddItem|
+||ItemEditActivity|
 
 ### Scanner
 |Responsibilities|Collaborators|
