@@ -105,6 +105,44 @@
 |Shows the user an estimate of the total value of the inventory ||
 |Searches the inventory for the item description/title||
 
+### InventoryFilterFragment
+|Responsibilities|Collaborators|
+|:-|:-|
+| Input a start and end date to filter items | Inventory |
+| Input a model to filter items| InventoryActivity | 
+| Input a keyword to filter items|| 
+| Select a tag to filter by ||
+| Select dates to filter by ||
+| Select description/title keyword to filter by ||
+
+
+### InventorySortFilter
+|Responsibilities|Collaborators|
+|:-|:-|
+| Sort items list based on date added| Inventory |
+| Sort items list based on make | InventoryActivity |
+| Sort items list based on description ||
+| Sort items list based on model ||
+| Sort items list based on value (ascending or descending) ||
+| Sort items list based on value ||
+
+
+### InventoryAddItem
+|Responsibilities|Collaborators|
+|:-|:-|
+|Allows scanning for serial numbers from barcodes|Inventory|
+|Allows removing and adding of the item’s tags|Item|
+|Allows adding a description of item|Scanner|
+|Allows adding a comment on item||
+|Allows adding the make of item||
+|Allows adding a estimated value of item||
+|Allows adding a date of item purchase/acquisition||
+|Allows adding a date of item purchase/acquisition||
+|Receives user input for adding images to item|MediaFragment|
+|Receives user input to cancel the addition of new item||
+|Receives user input to add the new time to inventory||
+
+
 
 ## Item
 
