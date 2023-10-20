@@ -71,3 +71,19 @@
 |Allows manual edits on all stored elements||
 |Receives user input to cancel the edits||
 |Receives user input to save the new edits|Item|
+
+### MediaFragment
+|Responsibilities|Collaborators|
+|:-|:-|
+|Allows user selection for getting an image from gallery or camera|AndroidGallery, AndroidCamera|
+
+### MediaFragment
+|Responsibilities|Collaborators|
+|:-|:-|
+|Allows user selection for getting an image from a gallery or camera. Open external android app.|AndroidGallery, AndroidCamera|
+
+### Scanner
+|Responsibilities|Collaborators|
+|:-|:-|
+|Connects to a OCR model that recognizes text from images||
+|Automatically identifies serial numbers from a given image||
