@@ -103,7 +103,7 @@
 |Create item adds item to the inventory||
 |Allows the user to search for items using item attributes ||
 |Shows the user an estimate of the total value of the inventory ||
-|Searches the inventory for the item title||
+|Searches the inventory for the item description/title||
 
 
 ## Item
@@ -124,7 +124,7 @@
 ### ItemViewActivity
 |Responsibilities|Collaborators|
 |:-|:-|
-|Displays details of an item such as title, description, comment, make, date added, value, images, and tags.|Item|
+|Displays details of an item such as title/description, comment, make, date added, value, images, and tags.|Item|
 |Receives input for user clicking a button to delete an item|DeleteItemFragment|
 |Receives input for user clicking a button to edit an item|EditItemFragment|
 
@@ -148,5 +148,5 @@
 ### Scanner
 |Responsibilities|Collaborators|
 |:-|:-|
-|Connects to a OCR model that recognizes text from images||
-|Automatically identifies serial numbers from a given image||
+|Connects to a OCR model that recognizes text from images|InventoryAddItem|
+|Automatically identifies serial numbers from a given image|InventoryAddItem|
