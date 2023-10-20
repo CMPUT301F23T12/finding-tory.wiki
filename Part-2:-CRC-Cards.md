@@ -187,4 +187,4 @@
 |Responsibilities|Collaborators|
 |:-|:-|
 |Connects to a OCR model that recognizes text from images|InventoryAddItem|
-|Automatically identifies serial numbers from a given image|InventoryAddItem|
+|Automatically identifies serial numbers from a given image|ItemEditActivity|
