@@ -1,7 +1,7 @@
 # CRC Cards for Part 2
 
 ## User
-## UserProfile
+### UserProfile
 |Responsibilities|Collaborators|
 |:-|:-|
 |Store actual user data such as username, password, display name etc||
