@@ -1,6 +1,48 @@
 # CRC Cards for Part 2
 
-## User Profile
+## UserProfile
+### User
+|Responsibilities|Collaborators|
+|:-|:-|
+|Store actual user data such as username, password, display name etc||
+
+### UserList
+|Responsibilities|Collaborators|
+|:-|:-|
+|Maintain a list of all UserProfileData, Provides methods to add, remove, and search for users||
+
+### LoginActivity
+|Responsibilities|Collaborators|
+|:-|:-|
+|Authenticate user based on provided credentials|RegisterActivity|
+|Redirect to the user profile page if authentication is successful|ProfileViewActivity|
+|Show error message if authentication fails||
+
+### RegisterActivity
+|Responsibilities|Collaborators|
+|:-|:-|
+|Allow the users to input their details for account creation|LoginActivity, LedgerActivity|
+|Validate input details (e.g password strength, unique username)|UserProfileData|
+|Save new user details to the database|
+
+### ProfileViewActivity
+|Responsibilities|Collaborators|
+|:-|:-|
+|Display user’s profile details (eg username, total ledgers)|LedgerActivity, ChangePasswordActivity|
+|Provide options to edit profile and change password|UserProfileData|
+
+### EditProfileActivity
+|Responsibilities|Collaborators|
+|:-|:-|
+|Allow user to edit their display name|ProfileViewActivity|
+|Save changes to the database||
+
+### ChangePasswordActivity
+|Responsibilities|Collaborators|
+|:-|:-|
+|Allow user to input old and new passwords|ProfileActivity|
+|Validate new password(eg, strength, not matching old password)||
+|UpdatePassword in the database|UserList|
 
 
 ## Ledger
