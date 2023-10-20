@@ -132,13 +132,13 @@
 |:-|:-|
 |Allows scanning for serial numbers from barcodes|Inventory|
 |Allows removing and adding of the item’s tags|Item|
-|Allows adding a description of item|Scanner|
-|Allows adding a comment on item||
+|Allows adding a description of item|OCRScanner|
+|Allows adding a comment on item|MediaFragment|
 |Allows adding the make of item||
 |Allows adding a estimated value of item||
 |Allows adding a date of item purchase/acquisition||
 |Allows adding a date of item purchase/acquisition||
-|Receives user input for adding images to item|MediaFragment|
+|Receives user input for adding images to item||
 |Receives user input to cancel the addition of new item||
 |Receives user input to add the new time to inventory||
 
@@ -171,7 +171,7 @@
 |:-|:-|
 |Displays the previously stored values obtained from item|Item|
 |Receives user input for adding images to item|MediaFragment|
-|Allows scanning for serial numbers from barcodes|Scanner|
+|Allows scanning for serial numbers from barcodes|OCRScanner|
 |Allows removing and adding of the item’s tags||
 |Allows manual edits on all stored elements||
 |Receives user input to cancel the edits||
@@ -183,7 +183,7 @@
 |Allows user selection for getting an image from a gallery or camera. Open external android app.|InventoryAddItem|
 ||ItemEditActivity|
 
-### Scanner
+### OCRScanner
 |Responsibilities|Collaborators|
 |:-|:-|
 |Connects to a OCR model that recognizes text from images|InventoryAddItem|
