@@ -61,4 +61,13 @@
 |Receives input for user clicking a button to delete an item|DeleteItemFragment|
 |Receives input for user clicking a button to edit an item|EditItemFragment|
 
-
+### ItemEditActivity
+|Responsibilities|Collaborators|
+|:-|:-|
+|Displays the previously stored values obtained from item|Item|
+|Receives user input for adding images to item|MediaFragment|
+|Allows scanning for serial numbers from barcodes|Scanner|
+|Allows removing and adding of the item’s tags||
+|Allows manual edits on all stored elements||
+|Receives user input to cancel the edits||
+|Receives user input to save the new edits|Item|
