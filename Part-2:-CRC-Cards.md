@@ -107,11 +107,11 @@
 ### Item
 |Responsibilities|Collaborators|
 |:-|:-|
-|Stores a brief description of the item||
-|Stores a comment of the item||
-|Stores the creation date of the item||
-|Stores the serial-number of the item||
-|Stores the make of the item||
+|Stores a brief description of the item|ItemViewActivity|
+|Stores a comment of the item|ItemEditActivity|
+|Stores the creation date of the item|InventoryActivity|
+|Stores the serial-number of the item|InventoryAddItem|
+|Stores the make of the item|DeleteItemFragment|
 |Stores the estimated value of the item||
 |Stores the model of the item||
 |Stores the tags of the item||
