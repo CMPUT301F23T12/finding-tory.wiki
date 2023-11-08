@@ -38,3 +38,22 @@
 ## To Work On
 1. Finalization of the CRC Cards
     * Will meet tomorrow (Thursday, Oct 19, 2023) to finalize CRC cards and upload CRC cards to Wiki
+
+# Meeting Minutes (Tuesday, Nov 8, 2023)
+
+## Attendance
+ - [x] Tawfeeq Mannan
+ - [x] Kevin Qian
+ - [x] Parshva Shah
+ - [x] Aakash Durairaj
+ - [x] Samin Zaman
+ - [x] Nnamdi Ajoku
+
+## Completed
+- Kevin completed the barebone functionality of the ItemViewActivity class ([US 02.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/10)).
+
+## To Work On
+- Parshva and Samin are working on the Item class ([US 01.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/1), [US 01.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/5), [US 01.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/8), [US 01.04.01](https://github.com/CMPUT301F23T12/finding-tory/issues/11))
+- Ajay is working towards adding core functionality to the tags in the Item class ([US 03.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/7), [US 03.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/4), [US 03.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/7)).
+- Tawfeeq is working towards the Inventory class, the inventory view activity and the associated inventory adapter ([US 02.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/3), [US 02.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/6)).
+- Kevin is figuring the integration with the FireStore DB
