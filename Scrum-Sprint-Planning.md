@@ -28,6 +28,8 @@
 
 ## Sprint Retrospective
 ### What went well?
+* We collaborated effectively twice throughout the week.
+* We are able to complete almost all of the half-way checkpoint items.
 
 ### What Could Be Improved?
 * Would have ideally started working on the app early but couldn’t due to midterms.
@@ -38,9 +40,12 @@
 * Completed list of items displayed in a user-friendly, total estimated value is calculated and displayed ([US 02.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/3), [US 02.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/6))
 * Completed bulk items deletion ([US 02.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/10))
 * Completed sorting items by date, description, make, value, and by ascending and descending ([US 02.04.01](https://github.com/CMPUT301F23T12/finding-tory/issues/14))
+* Completed displaying and creating tag(s) to items ([US 03.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/4)).
+* Generated Unit Tests and UI Tests.
+* Batch apply tags to one or more items, tags can be reused ([US 03.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/2), [US 03.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/7)).
 
 ### Work Not Completed
-
+* Still need to work on getting user with unique username ([US 06.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/20)).
 
 
 
