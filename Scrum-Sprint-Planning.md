@@ -30,9 +30,10 @@
 ### What went well?
 * We collaborated effectively twice throughout the week.
 * We are able to complete almost all of the half-way checkpoint items.
+* We achieved a working prototype that works well.
 
 ### What Could Be Improved?
-* Would have ideally started working on the app early but couldn’t due to midterms.
+* Would have ideally started working on the app earlier but couldn’t due to midterms.
 
 ## Sprint Review
 ### Work Completed
@@ -43,6 +44,7 @@
 * Completed displaying and creating tag(s) to items ([US 03.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/4)).
 * Generated Unit Tests and UI Tests.
 * Batch apply tags to one or more items, tags can be reused ([US 03.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/2), [US 03.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/7)).
+* Revised UML diagram so that it better reflects our project and the vision of the owner.
 
 ### Work Not Completed
 * Still need to work on getting user with unique username ([US 06.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/20)).
