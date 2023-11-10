@@ -21,7 +21,8 @@
 
 ## Project Part 3 Deliverables 
 
-TODO
+* [Object-Oriented Design](https://github.com/CMPUT301F23T12/finding-tory/wiki/Part-3:-UML-Class-Diagram)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F23T12/finding-tory/wiki/Scrum-Sprint-Planning)
 
 
 ## Project Part 4 Deliverables
