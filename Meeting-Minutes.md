@@ -58,7 +58,7 @@
 - Tawfeeq is working towards the Inventory class, the inventory view activity and the associated inventory adapter ([US 02.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/3), [US 02.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/6)).
 - Kevin is figuring the integration with the FireStore DB
 
-# Meeting Minutes (Saturday, Dec 3, 2023)
+# Meeting Minutes (Saturday, Dec 2, 2023)
 
 ## Attendance
  - [x] Tawfeeq Mannan
