@@ -57,3 +57,27 @@
 - Ajay is working towards adding core functionality to the tags in the Item class ([US 03.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/7), [US 03.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/4), [US 03.03.01](https://github.com/CMPUT301F23T12/finding-tory/issues/7)).
 - Tawfeeq is working towards the Inventory class, the inventory view activity and the associated inventory adapter ([US 02.01.01](https://github.com/CMPUT301F23T12/finding-tory/issues/3), [US 02.02.01](https://github.com/CMPUT301F23T12/finding-tory/issues/6)).
 - Kevin is figuring the integration with the FireStore DB
+
+# Meeting Minutes (Saturday, Dec 3, 2023)
+
+## Attendance
+ - [x] Tawfeeq Mannan
+ - [x] Kevin Qian
+ - [x] Parshva Shah
+ - [x] Aakash Durairaj
+ - [x] Samin Zaman
+ - [x] Nnamdi Ajoku
+
+## Completed
+- Filtering items by date, description, make, and tags.
+- Added unique ids to inventory and items.
+- Images store in Firebase
+- Scanner for serial number
+- Hashed user’s password
+- User remains logged in after closing the app
+
+## To Work On
+- Work on the UI and UX.
+- Leger view: show message when no inventories, increase font size of inventory name, change headline from "finding-tory".
+- Upsertview: change the headline from "finding-tory" to add/edit; change camera icon to barcode icon.
+- Merge AJ’s branch into main (US 06.01.01).
